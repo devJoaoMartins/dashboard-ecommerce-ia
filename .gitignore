@@ -1,0 +1,20 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Claude Code: configurações locais e skills de terceiros
+# (as skills são reinstaladas a partir do skills-lock.json, veja o README)
+.claude/settings.local.json
+.claude/skills/
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
